@@ -510,7 +510,7 @@ body{font-family:'DM Sans',sans-serif;touch-action:manipulation;}
     <div style="font-size:12px;color:rgba(255,255,255,.3);margin-top:12px;">You can always change these in Settings</div>
   </div>
 </div>
-@keyframes bounceIn{0%{transform:scale(0.3);opacity:0}60%{transform:scale(1.15)}80%{transform:scale(0.95)}100%{transform:scale(1);opacity:1}}
+<style>@keyframes bounceIn{0%{transform:scale(0.3);opacity:0}60%{transform:scale(1.15)}80%{transform:scale(0.95)}100%{transform:scale(1);opacity:1}}</style>
 
 <!-- ==================== WHO ARE YOU ==================== -->
 <div class="screen" id="screen-who">
@@ -776,7 +776,7 @@ function applyNames(){
   document.getElementById('who-child-icon').textContent=S.compEmoji;
   document.getElementById('c-pet-name').textContent=S.compName;
   document.getElementById('c-pet-avatar').textContent=getPetEmoji();
-  updatePetBar();
+  updateChildHeader();
   document.getElementById('p-subgreeting').textContent=getTodayDate()+' · '+pendingCount()+' tasks need attention';
 }
 
